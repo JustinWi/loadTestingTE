@@ -1,0 +1,22 @@
+{
+  "timestamp": "2025-12-29T23:29:48.117Z",
+  "test_type": "POST-CACHING",
+  "test_duration": 513993.7047,
+  "total_requests": 3106,
+  "error_rate": 0.684803605924018,
+  "server_errors": 0,
+  "timeout_errors": 0,
+  "response_time_avg": 3592.1377181905996,
+  "response_time_p95": 10132.814025,
+  "ttfb_avg": 131.16420080489365,
+  "ttfb_p95": 190.85515,
+  "cache_hits": 3106,
+  "cache_misses": 0,
+  "cache_hit_rate": "0%",
+  "homepage_p95": 11331.794489999998,
+  "lesson_plans_p95": 7832.606220000001,
+  "pilot_purpose_p95": 7644.620169999998,
+  "intro_syllabus_p95": 7340.2462399999995,
+  "ttfb_improvement": "97.9% faster",
+  "response_improvement": "-9.7% faster"
+}

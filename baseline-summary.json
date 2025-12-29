@@ -1,0 +1,18 @@
+{
+  "timestamp": "2025-12-29T21:03:54.511Z",
+  "test_duration": 38353.0099,
+  "total_requests": 21,
+  "error_rate": 1,
+  "server_errors": 0,
+  "timeout_errors": 0,
+  "response_time_avg": 6622.748742857143,
+  "response_time_p95": 9236.1584,
+  "ttfb_avg": 6377.1594904761905,
+  "ttfb_p95": 8661.9405,
+  "cache_hits": 0,
+  "cache_misses": 21,
+  "homepage_p95": 8776.34676,
+  "lesson_plans_p95": 7109.7939799999995,
+  "pilot_purpose_p95": 7585.593425000001,
+  "intro_syllabus_p95": 9345.2776
+}

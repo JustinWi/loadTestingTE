@@ -1,0 +1,7 @@
+# k6 binary (large file, can be downloaded)
+k6-v0.54.0-windows-amd64/
+k6.zip
+
+# Test output files (regenerated on each run)
+*-results.json
+*-output.txt
